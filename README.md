@@ -1,6 +1,6 @@
 # Melike Oktay
 
-I am a Computer Science student at Ankara University with a GPA of 3.81, currently focusing on offensive security and software engineering. I am actively gaining hands-on experience through internships and technical research projects.
+I am a Computer Science student at Ankara University with a GPA of 3.83, currently focusing on offensive security and software engineering. I am actively gaining hands-on experience through internships and technical research projects.
 
 ## Professional Experience
 
