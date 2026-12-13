@@ -50,7 +50,7 @@ I am a Computer Science student at Ankara University with a GPA of 3.83, current
 
 ## Social Profiles
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/melike-oktay-33829729a) [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@melike.oktay.r)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/melike-oktay-33829729a) [](https://mejq.github.io/)
 
 ## GitHub Statistics
 
